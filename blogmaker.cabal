@@ -76,9 +76,11 @@ executable blogmaker-exe
   build-depends:
       base >=4.7 && <5
     , containers >=0.6.7
+    , directory
     , optics >=0.4.2
     , pandoc
     , pandoc-types
     , path >=0.9.2 && <1
+    , path-io
     , text >=2.0 && <3
   default-language: Haskell2010

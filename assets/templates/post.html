@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="$lang$" xml:lang="$lang$"$if(dir)$ dir="$dir$"$endif$>
+<head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8" />
+    <meta name="generator" content="pandoc" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  $for(author-meta)$
+    <meta name="author" content="$author-meta$" />
+  $endfor$
+  $if(date-meta)$
+    <meta name="dcterms.date" content="$date-meta$" />
+  $endif$
+  $if(keywords)$
+    <meta name="keywords" content="$for(keywords)$$keywords$$sep$, $endfor$" />
+  $endif$
+  $if(description-meta)$
+    <meta name="description" content="$description-meta$" />
+  $endif$
+  <title>$if(title-prefix)$$title-prefix$ – $endif$$pagetitle$</title>
+  <link rel="stylesheet" href="https://unpkg.com/sakura.css/css/sakura.css" />
+  <link rel="stylesheet" href="https://unpkg.com/sakura.css/css/sakura-vader.css" media="screen and (prefers-color-scheme: dark)" />
+  <script type="text/javascript" id="MathJax-script" async
+    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+  </script>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="https://blog.camdar.io">Home</a> /
+      <a href="https://camdar.io">Resume</a> /
+      <a href="https://github.com/CT075">Github</a>
+    </nav>
+  </header>
+  <main>
+    $if(title)$
+      <header id="title-block-header">
+        <h1 class="title">$title$</h1>
+      </header>
+      $if(date)$
+        <blockquote class=metadata>
+          <time datetime="$date$">$date$</time>
+        </blockquote>
+      $endif$
+    $endif$
+    <article>
+      $body$
+    </article>
+  </main>
+</body>
+</html>
