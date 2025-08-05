@@ -31,6 +31,9 @@ custom-setup
 executable blogmaker-exe
   main-is: Main.hs
   other-modules:
+      Path.Extensions
+      Text.Pandoc.Extensions
+      Util
       Paths_blogmaker
   autogen-modules:
       Paths_blogmaker
@@ -64,6 +67,7 @@ executable blogmaker-exe
       OverloadedLabels
       OverloadedStrings
       PatternSynonyms
+      QuasiQuotes
       RankNTypes
       ScopedTypeVariables
       StandaloneDeriving
@@ -77,10 +81,15 @@ executable blogmaker-exe
       base >=4.7 && <5
     , containers >=0.6.7
     , directory
+    , exceptions
+    , filepath
     , optics >=0.4.2
+    , optparse-applicative
     , pandoc
     , pandoc-types
     , path >=0.9.2 && <1
     , path-io
     , text >=2.0 && <3
+    , time
+    , tomland
   default-language: Haskell2010

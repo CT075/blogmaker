@@ -27,6 +27,8 @@ custom-setup:
 dependencies:
 - base >= 4.7 && < 5
 - text >= 2.0 && < 3
+- filepath
+- exceptions
 - path >= 0.9.2 && < 1
 - path-io
 - containers >= 0.6.7
@@ -34,6 +36,9 @@ dependencies:
 - directory
 - pandoc
 - pandoc-types
+- optparse-applicative
+- time
+- tomland
 
 ghc-options:
 - -Wall
@@ -74,6 +79,7 @@ default-extensions:
 - OverloadedLabels
 - OverloadedStrings
 - PatternSynonyms
+- QuasiQuotes
 - RankNTypes
 - ScopedTypeVariables
 - StandaloneDeriving
