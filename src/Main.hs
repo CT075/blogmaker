@@ -2,6 +2,7 @@
 
 module Main (main) where
 
+import Control.Arrow
 import Control.Monad
 import Control.Monad.IO.Class
 import Data.Char
